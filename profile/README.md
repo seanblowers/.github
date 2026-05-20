@@ -21,16 +21,6 @@ As a part-time developer, I specialize in the core building blocks of the modern
 - **Workflow:** Git, GitHub, VS Code, and Agile Leadership.
 
 ---
-
-## 📊 GitHub Activity
-
-![Sean's GitHub Stats](https://github-readme-stats.vercel.app/api?username=seanblowers&show_icons=true&theme=radical&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seanblowers&layout=compact&theme=radical&hide_border=true)
-
----
-
 > "The best way to predict the future is to code it yourself."
 
 ---
-
-*“Code is poetry, and business is the stage.”*
